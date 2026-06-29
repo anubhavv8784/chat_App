@@ -15,3 +15,11 @@
 ```bash
 npm install
 node server/server.js
+
+# Chat App
+
+## Live Demo
+ https://chat-app-final-cwmh.onrender.com/
+
+## GitHub Repository
+ https://github.com/anubhavv8784/chat_App
